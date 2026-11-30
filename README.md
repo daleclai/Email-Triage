@@ -187,3 +187,11 @@ The tool is designed to read emails and add spreadsheet rows. It does not delete
 ## License
 
 Add a license before redistributing or reusing this project.
+
+**Google API Authentication**
+
+The automation requires Google OAuth credentials to access Gmail and Google Sheets. For security purposes, the project's `credentials.json` and `token.json` files are excluded from the GitHub repository and are not shared with the source code.
+
+Each person setting up the automation must configure their own Google Cloud project, enable the Gmail and Google Sheets APIs, create OAuth credentials, and authorize access using their own Google account. Their credentials are stored locally on their computer.
+
+This allows multiple team members to use the automation with their respective Google accounts without sharing authentication credentials.
