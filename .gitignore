@@ -230,3 +230,10 @@ token.json
 test.mbox
 
 credentials*.json
+
+# Additional Google OAuth credential copies
+credentials*.json
+
+# Local test data and generated files
+*.mbox
+test_output/
