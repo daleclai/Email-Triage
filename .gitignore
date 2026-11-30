@@ -228,3 +228,5 @@ token.json
 
 # Local test data
 test.mbox
+
+credentials*.json
