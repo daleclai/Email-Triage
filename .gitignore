@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Google OAuth credentials (never upload to GitHub)
+credentials.json
+token.json
+
+# Local test data
+test.mbox
